@@ -91,9 +91,9 @@
     ]
   },
   "dependencies": {
-    "@ai-sdk/openai-compatible": "^2.0.35",
+    "@ai-sdk/openai-compatible": "^3.0.104",
     "@fontsource/roboto": "^5.2.9",
-    "ai": "^6.0.116",
+    "ai": "^7.0.74",
     "beercss": "^4.0.19",
     "body-parser": "^1.20.4",
     "check-dependencies": "^2.0.0",
@@ -146,7 +146,7 @@
     "replace": "^1.2.2",
     "sanitize-filename": "^1.6.3",
     "sanitize-html": "1.4.2",
-    "semver": "^7.6.3",
+    "semver": "^7.8.5",
     "sequelize": "^6.37.3",
     "serve-index": "^1.9.1",
     "socket.io": "^3.1.2",
@@ -156,7 +156,7 @@
     "unzipper": "^0.12.3",
     "winston": "^3.16.0",
     "z85": "^0.0.2",
-    "zod": "^4.4.3"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@cyclonedx/cyclonedx-npm": "^2.0.0||^3.0.0||^4.00",
@@ -190,7 +190,7 @@
     "@types/portscanner": "^2.1.4",
     "@types/pug": "^2.0.10",
     "@types/sanitize-html": "^1.27.2",
-    "@types/semver": "^7.5.8",
+    "@types/semver": "^7.8.0",
     "@types/sequelize": "^4.28.20",
     "@types/serve-index": "^1.9.4",
     "@types/supertest": "^7.2.0",
