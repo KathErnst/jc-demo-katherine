@@ -126,7 +126,7 @@
     "hashids": "^2.3.0",
     "hbs": "^4.4.0",
     "helmet": "^4.6.0",
-    "html-entities": "^1.4.0",
+    "html-entities": "^2.6.0",
     "i18n": "^0.15.4",
     "js-yaml": "^4.3.2",
     "jsonwebtoken": "^9.0.3",
