@@ -91,10 +91,10 @@
     ]
   },
   "dependencies": {
-    "@ai-sdk/openai-compatible": "^3.0.105",
+    "@ai-sdk/openai-compatible": "^3.0.106",
     "@fontsource/roboto": "^5.3.1",
-    "ai": "^7.1.5",
-    "beercss": "^4.0.23",
+    "ai": "^7.1.7",
+    "beercss": "^5.0.3",
     "body-parser": "^2.4.0",
     "check-dependencies": "^2.0.0",
     "clarinet": "^0.12.6",
@@ -110,7 +110,7 @@
     "express": "^4.22.1",
     "express-ipfilter": "^1.4.0",
     "express-jwt": "^8.5.1",
-    "express-rate-limit": "^8.7.3",
+    "express-rate-limit": "^8.7.6",
     "express-robots-txt": "^0.5.0",
     "express-security.txt": "^2.0.0",
     "feature-policy": "^0.6.0",
@@ -118,14 +118,14 @@
     "file-type": "^22.3.0",
     "finale-rest": "^1.2.2",
     "fs-extra": "^11.4.1",
-    "glob": "^15.0.3",
+    "glob": "^15.0.5",
     "graceful-fs": "^4.2.12",
     "grunt": "^1.6.3",
     "grunt-contrib-compress": "^2.0.0",
     "grunt-replace-json": "^0.1.0",
     "hashids": "^2.3.0",
     "hbs": "^4.4.0",
-    "helmet": "^8.3.0",
+    "helmet": "^9.0.0",
     "html-entities": "^2.6.0",
     "i18n": "^0.15.4",
     "js-yaml": "^5.6.0",
@@ -146,7 +146,7 @@
     "replace": "^1.2.2",
     "sanitize-filename": "^1.6.3",
     "sanitize-html": "^2.18.2",
-    "semver": "^7.8.5",
+    "semver": "^7.8.6",
     "sequelize": "^6.37.8",
     "serve-index": "^1.9.1",
     "socket.io": "^4.8.4",
@@ -209,7 +209,7 @@
     "supertest": "^7.2.2",
     "tsx": "^4.21.0",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.75.0"
+    "typescript-eslint": "^8.76.0"
   },
   "engines": {
     "node": "22 - 26"
