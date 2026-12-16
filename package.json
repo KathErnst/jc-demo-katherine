@@ -118,7 +118,7 @@
     "file-type": "^22.3.0",
     "finale-rest": "^1.2.2",
     "fs-extra": "^11.4.1",
-    "glob": "^15.0.3",
+    "glob": "^15.0.5",
     "graceful-fs": "^4.2.12",
     "grunt": "^1.6.3",
     "grunt-contrib-compress": "^2.0.0",
@@ -209,7 +209,7 @@
     "supertest": "^7.2.2",
     "tsx": "^4.21.0",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.75.0"
+    "typescript-eslint": "^8.76.0"
   },
   "engines": {
     "node": "22 - 26"
