@@ -91,7 +91,7 @@
     ]
   },
   "dependencies": {
-    "@ai-sdk/openai-compatible": "^3.0.107",
+    "@ai-sdk/openai-compatible": "^3.0.112",
     "@fontsource/roboto": "^5.3.1",
     "ai": "^7.1.10",
     "beercss": "^5.0.3",
