@@ -59,7 +59,7 @@
     "ngy-cookie": "^6.0.1000",
     "postcss": "^8.5.35",
     "rxjs": "7.8.2",
-    "sass": "^2.1.0",
+    "sass": "^2.3.0",
     "snarkdown": "^2.0.0",
     "socket.io-client": "^4.8.4",
     "solidity-browser-compiler": "^1.1.0",
